@@ -1,0 +1,33 @@
+/*
+!/README.md
+
+!/sendai/
+/sendai/*
+!/sendai/V7/
+!/sendai/V8/
+
+!/miyagi/
+/miyagi/*
+!/miyagi/V5/
+
+!/anime/
+/anime/*
+!/anime/V3/
+
+# ?? Blender ?????????
+*.blend1
+/miyagi/V5/intermediate/
+
+# ?? anime/V3 ????????
+/anime/V3/study/
+
+# ??????
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
+
+!/建模与工作流详细.md
+
+!/.gitignore
+!/.gitattributes
