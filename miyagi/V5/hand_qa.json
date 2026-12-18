@@ -1,0 +1,26 @@
+{
+  "Hand.L": {
+    "nail_islands": 5,
+    "faces_per_nail": [
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "nonmanifold": 0,
+    "control_faces": 1750
+  },
+  "Hand.R": {
+    "nail_islands": 5,
+    "faces_per_nail": [
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "nonmanifold": 0,
+    "control_faces": 1750
+  }
+}

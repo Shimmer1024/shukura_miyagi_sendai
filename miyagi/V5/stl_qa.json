@@ -1,0 +1,22 @@
+{
+  "boundary_edges": 0,
+  "connected_components_number": 1,
+  "edges_number": 1828860,
+  "faces_number": 1219240,
+  "genus": 40,
+  "incident_faces_on_non_two_manifold_edges": 0,
+  "incident_faces_on_non_two_manifold_vertices": 0,
+  "is_mesh_two_manifold": true,
+  "non_two_manifold_edges": 0,
+  "non_two_manifold_vertices": 0,
+  "number_holes": 0,
+  "unreferenced_vertices": 0,
+  "vertices_number": 609542,
+  "size_mm": [
+    55.44637107849121,
+    45.091054916381836,
+    200.0002449947351
+  ],
+  "volume_mm3": 86953.37029730981,
+  "self_intersecting_faces": 0
+}

@@ -1,0 +1,14 @@
+00:00.359  blend            | Read blend: "E:\workspace\create_model\anime\V2\Miyagi_V5_Sendai_V7.blend"
+E:\workspace\create_model\sendai\V8\build.py:102: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat=b.data.materials.new('Warm chestnut');mat.use_nodes=True
+Info: Saved as "Miyagi_V5_Sendai_V8.blend"
+{'frames': 1140, 'max_expression': 0.5600000023841858, 'max_motion_mm': 0.20244121637702506, 'max_outside_mm': 8.377183177185003e-06, 'protected': 30854, 'vmd_eye_samples': 2280}
+01:36.562  render           | Saved: 'E:\workspace\create_model\sendai\V8\C.png'
+01:38.875  render           | Saved: 'E:\workspace\create_model\sendai\V8\D.png'
+01:41.328  render           | Saved: 'E:\workspace\create_model\sendai\V8\E.png'
+01:43.750  render           | Saved: 'E:\workspace\create_model\sendai\V8\F.png'
+01:46.203  render           | Saved: 'E:\workspace\create_model\sendai\V8\G.png'
+01:48.484  render           | Saved: 'E:\workspace\create_model\sendai\V8\H.png'
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

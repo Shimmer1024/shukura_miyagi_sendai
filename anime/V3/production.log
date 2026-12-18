@@ -1,0 +1,1818 @@
+00:00.375  blend            | Read blend: "E:\workspace\create_model\sendai\V8\Miyagi_V5_Sendai_V8.blend"
+inward Miyagi V5 R 0.8374006748199463
+inward Miyagi V5 L 0.8374006748199463
+inward Sendai V8 R 0.9872535467147827
+inward Sendai V8 L 0.9872535467147827
+Info: Packed 1 file(s)
+Info: Saved as "Miyagi_V5_Sendai_V8_V3.blend"
+00:53.094  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+01:44.938  cycles           | WARNING Could not create directory: "C:\Users\联想\AppData\Local/NVIDIA/OptixCache" Storing optix7cache.db in the current working directory.
+01:48.453  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0810.png.part.png'
+FRAME 810 55.22 recent mean 55.22
+01:51.516  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0275.png.part.png'
+FRAME 275 2.88 recent mean 29.05
+01:54.375  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0247.png.part.png'
+FRAME 247 2.75 recent mean 20.28
+01:57.453  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0308.png.part.png'
+FRAME 308 2.92 recent mean 15.94
+02:00.594  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0146.png.part.png'
+FRAME 146 3.03 recent mean 13.36
+02:03.766  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0366.png.part.png'
+FRAME 366 3.08 recent mean 11.65
+02:07.172  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0410.png.part.png'
+FRAME 410 3.26 recent mean 10.45
+02:10.797  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0660.png.part.png'
+FRAME 660 3.5 recent mean 9.58
+02:13.938  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0859.png.part.png'
+FRAME 859 3.04 recent mean 8.85
+02:16.860  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0802.png.part.png'
+FRAME 802 2.76 recent mean 8.24
+02:20.282  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0689.png.part.png'
+FRAME 689 3.34 recent mean 7.8
+02:23.516  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0441.png.part.png'
+FRAME 441 3.06 recent mean 7.4
+02:26.391  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0278.png.part.png'
+FRAME 278 2.79 recent mean 7.05
+02:29.375  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0636.png.part.png'
+FRAME 636 2.86 recent mean 6.75
+02:31.813  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0212.png.part.png'
+FRAME 212 2.33 recent mean 6.45
+02:34.953  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0649.png.part.png'
+FRAME 649 3.01 recent mean 6.24
+02:38.063  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0152.png.part.png'
+FRAME 152 3.01 recent mean 6.05
+02:41.219  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0074.png.part.png'
+FRAME 74 3.03 recent mean 5.88
+02:44.438  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0941.png.part.png'
+FRAME 941 3.1 recent mean 5.73
+02:47.469  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0821.png.part.png'
+FRAME 821 2.92 recent mean 5.59
+02:50.422  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0816.png.part.png'
+FRAME 816 2.82 recent mean 5.46
+02:53.485  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0550.png.part.png'
+FRAME 550 2.94 recent mean 5.35
+02:56.625  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0897.png.part.png'
+FRAME 897 3.04 recent mean 5.25
+02:59.750  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0716.png.part.png'
+FRAME 716 2.99 recent mean 5.15
+03:02.844  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0331.png.part.png'
+FRAME 331 2.99 recent mean 5.07
+03:05.953  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0891.png.part.png'
+FRAME 891 2.99 recent mean 4.99
+03:09.110  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0001.png.part.png'
+FRAME 1 3.01 recent mean 4.91
+03:12.219  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0002.png.part.png'
+FRAME 2 3.01 recent mean 4.85
+03:15.266  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0003.png.part.png'
+FRAME 3 2.93 recent mean 4.78
+03:18.328  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0004.png.part.png'
+FRAME 4 2.94 recent mean 4.72
+03:21.407  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0005.png.part.png'
+FRAME 5 2.98 recent mean 2.98
+03:24.532  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0006.png.part.png'
+FRAME 6 3.0 recent mean 2.98
+03:27.641  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0007.png.part.png'
+FRAME 7 2.99 recent mean 2.99
+03:30.750  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0008.png.part.png'
+FRAME 8 3.02 recent mean 2.99
+03:33.750  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0009.png.part.png'
+FRAME 9 2.85 recent mean 2.99
+03:36.672  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0010.png.part.png'
+FRAME 10 2.8 recent mean 2.98
+03:39.532  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0011.png.part.png'
+FRAME 11 2.75 recent mean 2.96
+03:42.391  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0012.png.part.png'
+FRAME 12 2.75 recent mean 2.93
+03:45.328  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0013.png.part.png'
+FRAME 13 2.84 recent mean 2.93
+03:48.360  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0014.png.part.png'
+FRAME 14 2.9 recent mean 2.93
+03:51.375  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0015.png.part.png'
+FRAME 15 2.89 recent mean 2.92
+03:54.328  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0016.png.part.png'
+FRAME 16 2.82 recent mean 2.91
+03:57.344  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0017.png.part.png'
+FRAME 17 2.92 recent mean 2.91
+04:00.328  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0018.png.part.png'
+FRAME 18 2.87 recent mean 2.91
+04:03.422  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0019.png.part.png'
+FRAME 19 2.93 recent mean 2.93
+04:06.516  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0020.png.part.png'
+FRAME 20 2.96 recent mean 2.93
+04:09.469  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0021.png.part.png'
+FRAME 21 2.84 recent mean 2.93
+04:12.438  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0022.png.part.png'
+FRAME 22 2.84 recent mean 2.92
+04:15.391  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0023.png.part.png'
+FRAME 23 2.81 recent mean 2.91
+04:18.328  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0024.png.part.png'
+FRAME 24 2.83 recent mean 2.91
+04:21.282  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0025.png.part.png'
+FRAME 25 2.8 recent mean 2.91
+04:24.203  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0026.png.part.png'
+FRAME 26 2.82 recent mean 2.9
+04:27.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0027.png.part.png'
+FRAME 27 2.76 recent mean 2.89
+04:30.032  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0028.png.part.png'
+FRAME 28 2.81 recent mean 2.89
+04:32.953  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0029.png.part.png'
+FRAME 29 2.81 recent mean 2.88
+04:35.891  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0030.png.part.png'
+FRAME 30 2.83 recent mean 2.88
+04:38.907  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0031.png.part.png'
+FRAME 31 2.91 recent mean 2.87
+04:42.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0032.png.part.png'
+FRAME 32 3.05 recent mean 2.88
+04:45.250  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0033.png.part.png'
+FRAME 33 3.04 recent mean 2.88
+04:48.297  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0034.png.part.png'
+FRAME 34 2.91 recent mean 2.88
+04:51.360  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0035.png.part.png'
+FRAME 35 2.91 recent mean 2.88
+04:54.391  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0036.png.part.png'
+FRAME 36 2.9 recent mean 2.87
+04:57.500  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0037.png.part.png'
+FRAME 37 2.99 recent mean 2.87
+05:00.532  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0038.png.part.png'
+FRAME 38 2.9 recent mean 2.87
+05:03.563  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0039.png.part.png'
+FRAME 39 2.87 recent mean 2.87
+05:06.547  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0040.png.part.png'
+FRAME 40 2.86 recent mean 2.87
+05:09.563  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0041.png.part.png'
+FRAME 41 2.88 recent mean 2.88
+05:12.532  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0042.png.part.png'
+FRAME 42 2.83 recent mean 2.88
+05:15.516  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0043.png.part.png'
+FRAME 43 2.86 recent mean 2.88
+05:18.594  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0044.png.part.png'
+FRAME 44 2.95 recent mean 2.88
+05:21.657  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0045.png.part.png'
+FRAME 45 2.92 recent mean 2.88
+05:24.641  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0046.png.part.png'
+FRAME 46 2.87 recent mean 2.88
+05:27.688  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0047.png.part.png'
+FRAME 47 2.89 recent mean 2.88
+05:30.719  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0048.png.part.png'
+FRAME 48 2.93 recent mean 2.88
+05:33.797  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0049.png.part.png'
+FRAME 49 2.96 recent mean 2.88
+05:39.922  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0050.png.part.png'
+FRAME 50 6.01 recent mean 2.99
+05:45.516  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0051.png.part.png'
+FRAME 51 5.46 recent mean 3.07
+05:50.828  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0052.png.part.png'
+FRAME 52 5.16 recent mean 3.15
+05:55.266  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0053.png.part.png'
+FRAME 53 4.3 recent mean 3.2
+05:59.985  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0054.png.part.png'
+FRAME 54 4.59 recent mean 3.26
+06:05.047  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0055.png.part.png'
+FRAME 55 4.94 recent mean 3.33
+06:10.078  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0056.png.part.png'
+FRAME 56 4.9 recent mean 3.4
+06:15.250  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0057.png.part.png'
+FRAME 57 5.05 recent mean 3.48
+06:20.375  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0058.png.part.png'
+FRAME 58 4.97 recent mean 3.55
+06:25.532  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0059.png.part.png'
+FRAME 59 5.05 recent mean 3.62
+06:30.672  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0060.png.part.png'
+FRAME 60 5.02 recent mean 3.7
+06:35.828  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0061.png.part.png'
+FRAME 61 5.05 recent mean 3.77
+06:41.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0062.png.part.png'
+FRAME 62 5.02 recent mean 3.83
+06:46.219  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0063.png.part.png'
+FRAME 63 5.1 recent mean 3.9
+06:51.469  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0064.png.part.png'
+FRAME 64 5.11 recent mean 3.97
+06:56.688  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0065.png.part.png'
+FRAME 65 5.09 recent mean 4.05
+07:01.969  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0066.png.part.png'
+FRAME 66 5.15 recent mean 4.12
+07:07.328  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0067.png.part.png'
+FRAME 67 5.19 recent mean 4.2
+07:12.657  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0068.png.part.png'
+FRAME 68 5.19 recent mean 4.27
+07:17.953  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0069.png.part.png'
+FRAME 69 5.17 recent mean 4.35
+07:23.219  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0070.png.part.png'
+FRAME 70 5.12 recent mean 4.42
+07:28.485  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0071.png.part.png'
+FRAME 71 5.13 recent mean 4.5
+07:33.797  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0072.png.part.png'
+FRAME 72 5.18 recent mean 4.58
+07:39.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0073.png.part.png'
+FRAME 73 5.17 recent mean 4.65
+07:44.422  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0075.png.part.png'
+FRAME 75 5.17 recent mean 4.73
+07:49.782  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0076.png.part.png'
+FRAME 76 5.22 recent mean 4.81
+07:55.110  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0077.png.part.png'
+FRAME 77 5.21 recent mean 4.88
+08:00.469  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0078.png.part.png'
+FRAME 78 5.22 recent mean 4.96
+08:05.860  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0079.png.part.png'
+FRAME 79 5.27 recent mean 5.04
+08:11.078  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0080.png.part.png'
+FRAME 80 5.11 recent mean 5.11
+08:17.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0081.png.part.png'
+FRAME 81 5.74 recent mean 5.1
+08:22.703  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0082.png.part.png'
+FRAME 82 5.59 recent mean 5.11
+08:28.360  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0083.png.part.png'
+FRAME 83 5.52 recent mean 5.12
+08:34.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0084.png.part.png'
+FRAME 84 5.5 recent mean 5.16
+08:39.407  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0085.png.part.png'
+FRAME 85 5.3 recent mean 5.18
+08:44.782  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0086.png.part.png'
+FRAME 86 5.25 recent mean 5.19
+08:50.219  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0087.png.part.png'
+FRAME 87 5.32 recent mean 5.21
+08:55.594  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0088.png.part.png'
+FRAME 88 5.25 recent mean 5.21
+09:01.032  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0089.png.part.png'
+FRAME 89 5.27 recent mean 5.22
+09:06.672  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0090.png.part.png'
+FRAME 90 5.52 recent mean 5.24
+09:12.172  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0091.png.part.png'
+FRAME 91 5.38 recent mean 5.25
+09:17.594  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0092.png.part.png'
+FRAME 92 5.28 recent mean 5.26
+09:23.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0093.png.part.png'
+FRAME 93 5.35 recent mean 5.27
+09:28.438  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0094.png.part.png'
+FRAME 94 5.22 recent mean 5.27
+09:33.797  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0095.png.part.png'
+FRAME 95 5.22 recent mean 5.28
+09:39.172  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0096.png.part.png'
+FRAME 96 5.22 recent mean 5.28
+09:44.563  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0097.png.part.png'
+FRAME 97 5.26 recent mean 5.29
+09:49.907  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0098.png.part.png'
+FRAME 98 5.23 recent mean 5.29
+09:55.297  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0099.png.part.png'
+FRAME 99 5.26 recent mean 5.29
+10:00.688  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0100.png.part.png'
+FRAME 100 5.24 recent mean 5.29
+10:06.016  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0101.png.part.png'
+FRAME 101 5.21 recent mean 5.29
+10:11.344  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0102.png.part.png'
+FRAME 102 5.19 recent mean 5.3
+10:16.750  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0103.png.part.png'
+FRAME 103 5.29 recent mean 5.3
+10:22.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0104.png.part.png'
+FRAME 104 5.23 recent mean 5.3
+10:27.375  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0105.png.part.png'
+FRAME 105 5.15 recent mean 5.3
+10:32.750  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0106.png.part.png'
+FRAME 106 5.24 recent mean 5.3
+10:38.078  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0107.png.part.png'
+FRAME 107 5.22 recent mean 5.3
+10:43.344  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0108.png.part.png'
+FRAME 108 5.09 recent mean 5.3
+10:48.625  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0109.png.part.png'
+FRAME 109 5.19 recent mean 5.3
+10:53.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0110.png.part.png'
+FRAME 110 4.32 recent mean 5.27
+10:56.110  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0111.png.part.png'
+FRAME 111 2.91 recent mean 5.17
+10:59.078  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0112.png.part.png'
+FRAME 112 2.87 recent mean 5.08
+11:02.078  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0113.png.part.png'
+FRAME 113 2.88 recent mean 5.0
+11:05.032  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0114.png.part.png'
+FRAME 114 2.81 recent mean 4.91
+11:07.969  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0115.png.part.png'
+FRAME 115 2.83 recent mean 4.82
+11:10.875  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0116.png.part.png'
+FRAME 116 2.78 recent mean 4.74
+11:13.766  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0117.png.part.png'
+FRAME 117 2.78 recent mean 4.66
+11:16.735  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0118.png.part.png'
+FRAME 118 2.86 recent mean 4.58
+11:19.672  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0119.png.part.png'
+FRAME 119 2.84 recent mean 4.5
+11:22.657  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0120.png.part.png'
+FRAME 120 2.83 recent mean 4.41
+11:25.578  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0121.png.part.png'
+FRAME 121 2.83 recent mean 4.32
+11:28.532  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0122.png.part.png'
+FRAME 122 2.83 recent mean 4.24
+11:31.485  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0123.png.part.png'
+FRAME 123 2.82 recent mean 4.15
+11:34.453  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0124.png.part.png'
+FRAME 124 2.84 recent mean 4.08
+11:37.407  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0125.png.part.png'
+FRAME 125 2.84 recent mean 4.0
+11:40.328  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0126.png.part.png'
+FRAME 126 2.8 recent mean 3.92
+11:43.266  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0127.png.part.png'
+FRAME 127 2.82 recent mean 3.83
+11:46.172  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0128.png.part.png'
+FRAME 128 2.82 recent mean 3.75
+11:49.078  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0129.png.part.png'
+FRAME 129 2.78 recent mean 3.67
+11:51.969  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0130.png.part.png'
+FRAME 130 2.77 recent mean 3.59
+11:54.907  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0131.png.part.png'
+FRAME 131 2.82 recent mean 3.51
+11:57.813  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0132.png.part.png'
+FRAME 132 2.79 recent mean 3.43
+12:00.735  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0133.png.part.png'
+FRAME 133 2.8 recent mean 3.35
+12:03.625  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0134.png.part.png'
+FRAME 134 2.79 recent mean 3.26
+12:06.532  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0135.png.part.png'
+FRAME 135 2.8 recent mean 3.19
+12:09.469  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0136.png.part.png'
+FRAME 136 2.83 recent mean 3.11
+12:12.407  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0137.png.part.png'
+FRAME 137 2.82 recent mean 3.03
+12:15.360  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0138.png.part.png'
+FRAME 138 2.82 recent mean 2.95
+12:18.282  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0139.png.part.png'
+FRAME 139 2.8 recent mean 2.87
+12:21.219  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0140.png.part.png'
+FRAME 140 2.82 recent mean 2.82
+12:24.188  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0141.png.part.png'
+FRAME 141 2.85 recent mean 2.82
+12:27.188  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0142.png.part.png'
+FRAME 142 2.88 recent mean 2.82
+12:30.157  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0143.png.part.png'
+FRAME 143 2.86 recent mean 2.82
+12:33.172  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0144.png.part.png'
+FRAME 144 2.88 recent mean 2.82
+12:36.172  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0145.png.part.png'
+FRAME 145 2.86 recent mean 2.82
+12:39.188  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0147.png.part.png'
+FRAME 147 2.92 recent mean 2.83
+12:42.235  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0148.png.part.png'
+FRAME 148 2.96 recent mean 2.83
+12:45.266  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0149.png.part.png'
+FRAME 149 2.89 recent mean 2.83
+12:48.282  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0150.png.part.png'
+FRAME 150 2.92 recent mean 2.84
+12:51.297  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0151.png.part.png'
+FRAME 151 2.91 recent mean 2.84
+12:54.297  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0153.png.part.png'
+FRAME 153 2.88 recent mean 2.84
+12:57.313  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0154.png.part.png'
+FRAME 154 2.9 recent mean 2.84
+13:00.360  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0155.png.part.png'
+FRAME 155 2.92 recent mean 2.85
+13:03.391  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0156.png.part.png'
+FRAME 156 2.88 recent mean 2.85
+13:06.407  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0157.png.part.png'
+FRAME 157 2.89 recent mean 2.85
+13:09.391  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0158.png.part.png'
+FRAME 158 2.88 recent mean 2.85
+13:12.391  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0159.png.part.png'
+FRAME 159 2.88 recent mean 2.85
+13:15.422  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0160.png.part.png'
+FRAME 160 2.92 recent mean 2.86
+13:18.438  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0161.png.part.png'
+FRAME 161 2.92 recent mean 2.86
+13:21.500  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0162.png.part.png'
+FRAME 162 2.92 recent mean 2.87
+13:24.532  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0163.png.part.png'
+FRAME 163 2.9 recent mean 2.87
+13:27.563  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0164.png.part.png'
+FRAME 164 2.91 recent mean 2.87
+13:30.532  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0165.png.part.png'
+FRAME 165 2.88 recent mean 2.88
+13:33.563  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0166.png.part.png'
+FRAME 166 2.9 recent mean 2.88
+13:36.547  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0167.png.part.png'
+FRAME 167 2.87 recent mean 2.88
+13:39.532  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0168.png.part.png'
+FRAME 168 2.91 recent mean 2.89
+13:42.563  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0169.png.part.png'
+FRAME 169 2.92 recent mean 2.89
+13:45.610  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0170.png.part.png'
+FRAME 170 2.88 recent mean 2.89
+13:48.625  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0171.png.part.png'
+FRAME 171 2.91 recent mean 2.89
+13:51.625  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0172.png.part.png'
+FRAME 172 2.89 recent mean 2.9
+13:54.657  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0173.png.part.png'
+FRAME 173 2.9 recent mean 2.9
+13:57.688  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0174.png.part.png'
+FRAME 174 2.9 recent mean 2.9
+14:00.703  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0175.png.part.png'
+FRAME 175 2.9 recent mean 2.9
+14:03.735  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0176.png.part.png'
+FRAME 176 2.92 recent mean 2.9
+14:06.735  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0177.png.part.png'
+FRAME 177 2.92 recent mean 2.9
+14:09.813  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0178.png.part.png'
+FRAME 178 2.91 recent mean 2.9
+14:12.375  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0179.png.part.png'
+FRAME 179 2.47 recent mean 2.89
+14:14.922  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0180.png.part.png'
+FRAME 180 2.46 recent mean 2.87
+14:17.500  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0181.png.part.png'
+FRAME 181 2.45 recent mean 2.86
+14:20.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0182.png.part.png'
+FRAME 182 2.46 recent mean 2.84
+14:22.657  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0183.png.part.png'
+FRAME 183 2.46 recent mean 2.83
+14:25.266  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0184.png.part.png'
+FRAME 184 2.48 recent mean 2.81
+14:27.797  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0185.png.part.png'
+FRAME 185 2.45 recent mean 2.8
+14:30.407  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0186.png.part.png'
+FRAME 186 2.49 recent mean 2.79
+14:32.985  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0187.png.part.png'
+FRAME 187 2.46 recent mean 2.77
+14:35.532  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0188.png.part.png'
+FRAME 188 2.44 recent mean 2.76
+14:38.125  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0189.png.part.png'
+FRAME 189 2.47 recent mean 2.74
+14:40.703  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0190.png.part.png'
+FRAME 190 2.48 recent mean 2.73
+14:43.344  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0191.png.part.png'
+FRAME 191 2.52 recent mean 2.71
+14:45.922  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0192.png.part.png'
+FRAME 192 2.47 recent mean 2.7
+14:48.485  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0193.png.part.png'
+FRAME 193 2.43 recent mean 2.68
+14:51.047  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0194.png.part.png'
+FRAME 194 2.46 recent mean 2.67
+14:53.625  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0195.png.part.png'
+FRAME 195 2.46 recent mean 2.66
+14:56.203  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0196.png.part.png'
+FRAME 196 2.45 recent mean 2.64
+14:58.813  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0197.png.part.png'
+FRAME 197 2.49 recent mean 2.63
+15:01.407  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0198.png.part.png'
+FRAME 198 2.48 recent mean 2.61
+15:03.953  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0199.png.part.png'
+FRAME 199 2.45 recent mean 2.6
+15:06.516  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0200.png.part.png'
+FRAME 200 2.43 recent mean 2.58
+15:09.047  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0201.png.part.png'
+FRAME 201 2.45 recent mean 2.57
+15:11.610  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0202.png.part.png'
+FRAME 202 2.43 recent mean 2.55
+15:14.203  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0203.png.part.png'
+FRAME 203 2.46 recent mean 2.54
+15:16.766  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0204.png.part.png'
+FRAME 204 2.43 recent mean 2.52
+15:19.344  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0205.png.part.png'
+FRAME 205 2.45 recent mean 2.51
+15:21.875  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0206.png.part.png'
+FRAME 206 2.42 recent mean 2.49
+15:24.375  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0207.png.part.png'
+FRAME 207 2.38 recent mean 2.47
+15:26.813  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0208.png.part.png'
+FRAME 208 2.33 recent mean 2.45
+15:29.219  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0209.png.part.png'
+FRAME 209 2.31 recent mean 2.45
+15:31.610  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0210.png.part.png'
+FRAME 210 2.25 recent mean 2.44
+15:33.922  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0211.png.part.png'
+FRAME 211 2.21 recent mean 2.43
+15:36.203  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0213.png.part.png'
+FRAME 213 2.17 recent mean 2.42
+15:38.969  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0214.png.part.png'
+FRAME 214 2.67 recent mean 2.43
+15:41.766  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0215.png.part.png'
+FRAME 215 2.66 recent mean 2.44
+15:44.578  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0216.png.part.png'
+FRAME 216 2.72 recent mean 2.44
+15:47.375  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0217.png.part.png'
+FRAME 217 2.68 recent mean 2.45
+15:50.157  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0218.png.part.png'
+FRAME 218 2.66 recent mean 2.46
+15:52.938  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0219.png.part.png'
+FRAME 219 2.68 recent mean 2.47
+15:55.703  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0220.png.part.png'
+FRAME 220 2.65 recent mean 2.47
+15:58.453  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0221.png.part.png'
+FRAME 221 2.64 recent mean 2.48
+16:01.235  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0222.png.part.png'
+FRAME 222 2.66 recent mean 2.48
+16:04.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0223.png.part.png'
+FRAME 223 2.66 recent mean 2.49
+16:06.766  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0224.png.part.png'
+FRAME 224 2.67 recent mean 2.5
+16:09.547  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0225.png.part.png'
+FRAME 225 2.67 recent mean 2.5
+16:12.297  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0226.png.part.png'
+FRAME 226 2.64 recent mean 2.51
+16:15.032  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0227.png.part.png'
+FRAME 227 2.62 recent mean 2.51
+16:17.813  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0228.png.part.png'
+FRAME 228 2.65 recent mean 2.52
+16:20.578  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0229.png.part.png'
+FRAME 229 2.65 recent mean 2.52
+16:23.344  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0230.png.part.png'
+FRAME 230 2.65 recent mean 2.53
+16:26.078  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0231.png.part.png'
+FRAME 231 2.62 recent mean 2.54
+16:28.828  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0232.png.part.png'
+FRAME 232 2.64 recent mean 2.54
+16:31.625  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0233.png.part.png'
+FRAME 233 2.67 recent mean 2.55
+16:34.375  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0234.png.part.png'
+FRAME 234 2.64 recent mean 2.56
+16:37.141  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0235.png.part.png'
+FRAME 235 2.67 recent mean 2.57
+16:39.922  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0236.png.part.png'
+FRAME 236 2.65 recent mean 2.57
+16:42.688  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0237.png.part.png'
+FRAME 237 2.63 recent mean 2.58
+16:45.438  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0238.png.part.png'
+FRAME 238 2.6 recent mean 2.59
+16:48.157  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0239.png.part.png'
+FRAME 239 2.62 recent mean 2.6
+16:50.891  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0240.png.part.png'
+FRAME 240 2.61 recent mean 2.61
+16:53.610  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0241.png.part.png'
+FRAME 241 2.61 recent mean 2.62
+16:56.297  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0242.png.part.png'
+FRAME 242 2.55 recent mean 2.63
+16:58.985  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0243.png.part.png'
+FRAME 243 2.59 recent mean 2.64
+17:01.688  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0244.png.part.png'
+FRAME 244 2.56 recent mean 2.64
+17:04.328  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0245.png.part.png'
+FRAME 245 2.52 recent mean 2.64
+17:07.016  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0246.png.part.png'
+FRAME 246 2.57 recent mean 2.63
+17:09.688  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0248.png.part.png'
+FRAME 248 2.56 recent mean 2.63
+17:12.344  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0249.png.part.png'
+FRAME 249 2.54 recent mean 2.62
+17:15.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0250.png.part.png'
+FRAME 250 2.52 recent mean 2.62
+17:17.625  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0251.png.part.png'
+FRAME 251 2.54 recent mean 2.61
+17:20.313  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0252.png.part.png'
+FRAME 252 2.55 recent mean 2.61
+17:22.985  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0253.png.part.png'
+FRAME 253 2.56 recent mean 2.61
+17:25.688  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0254.png.part.png'
+FRAME 254 2.61 recent mean 2.61
+17:28.391  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0255.png.part.png'
+FRAME 255 2.57 recent mean 2.6
+17:31.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0256.png.part.png'
+FRAME 256 2.58 recent mean 2.6
+17:33.828  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0257.png.part.png'
+FRAME 257 2.61 recent mean 2.6
+17:36.532  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0258.png.part.png'
+FRAME 258 2.6 recent mean 2.6
+17:39.235  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0259.png.part.png'
+FRAME 259 2.56 recent mean 2.6
+17:41.922  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0260.png.part.png'
+FRAME 260 2.59 recent mean 2.59
+17:44.641  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0261.png.part.png'
+FRAME 261 2.61 recent mean 2.59
+17:47.375  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0262.png.part.png'
+FRAME 262 2.59 recent mean 2.59
+17:50.078  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0263.png.part.png'
+FRAME 263 2.6 recent mean 2.59
+17:52.797  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0264.png.part.png'
+FRAME 264 2.59 recent mean 2.59
+17:55.532  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0265.png.part.png'
+FRAME 265 2.6 recent mean 2.59
+17:58.297  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0266.png.part.png'
+FRAME 266 2.65 recent mean 2.58
+18:01.047  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0267.png.part.png'
+FRAME 267 2.63 recent mean 2.58
+18:03.782  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0268.png.part.png'
+FRAME 268 2.65 recent mean 2.58
+18:06.532  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0269.png.part.png'
+FRAME 269 2.64 recent mean 2.59
+18:09.266  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0270.png.part.png'
+FRAME 270 2.64 recent mean 2.59
+18:12.032  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0271.png.part.png'
+FRAME 271 2.64 recent mean 2.59
+18:14.797  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0272.png.part.png'
+FRAME 272 2.64 recent mean 2.59
+18:17.578  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0273.png.part.png'
+FRAME 273 2.69 recent mean 2.59
+18:20.375  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0274.png.part.png'
+FRAME 274 2.69 recent mean 2.6
+18:23.141  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0276.png.part.png'
+FRAME 276 2.65 recent mean 2.6
+18:25.875  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0277.png.part.png'
+FRAME 277 2.64 recent mean 2.6
+18:28.672  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0279.png.part.png'
+FRAME 279 2.66 recent mean 2.61
+18:31.422  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0280.png.part.png'
+FRAME 280 2.64 recent mean 2.61
+18:34.203  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0281.png.part.png'
+FRAME 281 2.66 recent mean 2.61
+18:36.985  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0282.png.part.png'
+FRAME 282 2.66 recent mean 2.62
+18:39.735  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0283.png.part.png'
+FRAME 283 2.64 recent mean 2.62
+18:42.500  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0284.png.part.png'
+FRAME 284 2.65 recent mean 2.62
+18:45.250  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0285.png.part.png'
+FRAME 285 2.62 recent mean 2.63
+18:48.016  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0286.png.part.png'
+FRAME 286 2.66 recent mean 2.63
+18:50.828  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0287.png.part.png'
+FRAME 287 2.69 recent mean 2.63
+18:53.672  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0288.png.part.png'
+FRAME 288 2.72 recent mean 2.64
+18:56.532  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0289.png.part.png'
+FRAME 289 2.73 recent mean 2.64
+18:59.344  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0290.png.part.png'
+FRAME 290 2.7 recent mean 2.64
+19:02.188  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0291.png.part.png'
+FRAME 291 2.7 recent mean 2.65
+19:05.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0292.png.part.png'
+FRAME 292 2.72 recent mean 2.65
+19:07.875  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0293.png.part.png'
+FRAME 293 2.77 recent mean 2.66
+19:10.750  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0294.png.part.png'
+FRAME 294 2.74 recent mean 2.66
+19:13.657  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0295.png.part.png'
+FRAME 295 2.79 recent mean 2.67
+19:16.594  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0296.png.part.png'
+FRAME 296 2.84 recent mean 2.68
+19:19.969  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0297.png.part.png'
+FRAME 297 3.28 recent mean 2.7
+19:23.438  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0298.png.part.png'
+FRAME 298 3.23 recent mean 2.72
+19:26.313  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0299.png.part.png'
+FRAME 299 2.74 recent mean 2.72
+19:29.219  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0300.png.part.png'
+FRAME 300 2.83 recent mean 2.73
+19:32.141  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0301.png.part.png'
+FRAME 301 2.81 recent mean 2.74
+19:35.016  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0302.png.part.png'
+FRAME 302 2.74 recent mean 2.74
+19:37.875  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0303.png.part.png'
+FRAME 303 2.74 recent mean 2.74
+19:40.750  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0304.png.part.png'
+FRAME 304 2.77 recent mean 2.75
+19:43.610  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0305.png.part.png'
+FRAME 305 2.76 recent mean 2.75
+19:46.500  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0306.png.part.png'
+FRAME 306 2.76 recent mean 2.75
+19:49.407  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0307.png.part.png'
+FRAME 307 2.76 recent mean 2.76
+19:52.313  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0309.png.part.png'
+FRAME 309 2.82 recent mean 2.76
+19:55.219  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0310.png.part.png'
+FRAME 310 2.78 recent mean 2.76
+19:58.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0311.png.part.png'
+FRAME 311 2.75 recent mean 2.77
+20:01.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0312.png.part.png'
+FRAME 312 2.81 recent mean 2.77
+20:03.922  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0313.png.part.png'
+FRAME 313 2.8 recent mean 2.78
+20:06.891  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0314.png.part.png'
+FRAME 314 2.83 recent mean 2.78
+20:09.860  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0315.png.part.png'
+FRAME 315 2.86 recent mean 2.79
+20:12.828  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0316.png.part.png'
+FRAME 316 2.84 recent mean 2.8
+20:15.750  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0317.png.part.png'
+FRAME 317 2.81 recent mean 2.8
+20:18.703  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0318.png.part.png'
+FRAME 318 2.84 recent mean 2.81
+20:21.672  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0319.png.part.png'
+FRAME 319 2.84 recent mean 2.81
+20:24.641  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0320.png.part.png'
+FRAME 320 2.87 recent mean 2.82
+20:27.625  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0321.png.part.png'
+FRAME 321 2.84 recent mean 2.82
+20:30.594  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0322.png.part.png'
+FRAME 322 2.83 recent mean 2.83
+20:33.547  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0323.png.part.png'
+FRAME 323 2.84 recent mean 2.83
+20:36.516  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0324.png.part.png'
+FRAME 324 2.87 recent mean 2.83
+20:39.469  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0325.png.part.png'
+FRAME 325 2.84 recent mean 2.84
+20:42.438  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0326.png.part.png'
+FRAME 326 2.85 recent mean 2.84
+20:45.407  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0327.png.part.png'
+FRAME 327 2.85 recent mean 2.84
+20:48.344  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0328.png.part.png'
+FRAME 328 2.85 recent mean 2.83
+20:51.328  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0329.png.part.png'
+FRAME 329 2.86 recent mean 2.81
+20:54.328  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0330.png.part.png'
+FRAME 330 2.87 recent mean 2.82
+20:57.328  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0332.png.part.png'
+FRAME 332 2.9 recent mean 2.82
+21:00.360  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0333.png.part.png'
+FRAME 333 2.91 recent mean 2.82
+21:03.360  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0334.png.part.png'
+FRAME 334 2.89 recent mean 2.83
+21:06.360  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0335.png.part.png'
+FRAME 335 2.89 recent mean 2.83
+21:09.391  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0336.png.part.png'
+FRAME 336 2.9 recent mean 2.84
+21:12.391  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0337.png.part.png'
+FRAME 337 2.88 recent mean 2.84
+21:15.422  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0338.png.part.png'
+FRAME 338 2.9 recent mean 2.85
+21:18.453  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0339.png.part.png'
+FRAME 339 2.93 recent mean 2.85
+21:21.485  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0340.png.part.png'
+FRAME 340 2.89 recent mean 2.85
+21:24.532  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0341.png.part.png'
+FRAME 341 2.9 recent mean 2.86
+21:27.547  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0342.png.part.png'
+FRAME 342 2.91 recent mean 2.86
+21:30.563  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0343.png.part.png'
+FRAME 343 2.91 recent mean 2.87
+21:33.641  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0344.png.part.png'
+FRAME 344 2.91 recent mean 2.87
+21:36.703  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0345.png.part.png'
+FRAME 345 2.97 recent mean 2.87
+21:39.813  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0346.png.part.png'
+FRAME 346 2.96 recent mean 2.88
+21:42.907  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0347.png.part.png'
+FRAME 347 2.97 recent mean 2.88
+21:45.985  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0348.png.part.png'
+FRAME 348 2.95 recent mean 2.89
+21:49.063  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0349.png.part.png'
+FRAME 349 2.97 recent mean 2.89
+21:52.125  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0350.png.part.png'
+FRAME 350 2.96 recent mean 2.9
+21:55.266  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0351.png.part.png'
+FRAME 351 3.02 recent mean 2.9
+21:58.344  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0352.png.part.png'
+FRAME 352 2.96 recent mean 2.9
+22:01.422  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0353.png.part.png'
+FRAME 353 2.97 recent mean 2.91
+22:04.438  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0354.png.part.png'
+FRAME 354 2.91 recent mean 2.91
+22:07.485  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0355.png.part.png'
+FRAME 355 2.93 recent mean 2.91
+22:10.516  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0356.png.part.png'
+FRAME 356 2.91 recent mean 2.92
+22:13.563  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0357.png.part.png'
+FRAME 357 2.91 recent mean 2.92
+22:16.563  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0358.png.part.png'
+FRAME 358 2.88 recent mean 2.92
+22:19.610  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0359.png.part.png'
+FRAME 359 2.91 recent mean 2.92
+22:22.594  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0360.png.part.png'
+FRAME 360 2.86 recent mean 2.92
+22:25.578  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0361.png.part.png'
+FRAME 361 2.86 recent mean 2.92
+22:28.563  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0362.png.part.png'
+FRAME 362 2.88 recent mean 2.92
+22:31.563  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0363.png.part.png'
+FRAME 363 2.88 recent mean 2.92
+22:34.578  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0364.png.part.png'
+FRAME 364 2.92 recent mean 2.92
+22:37.641  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0365.png.part.png'
+FRAME 365 2.92 recent mean 2.92
+22:40.641  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0367.png.part.png'
+FRAME 367 2.89 recent mean 2.92
+22:43.657  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0368.png.part.png'
+FRAME 368 2.86 recent mean 2.92
+22:46.657  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0369.png.part.png'
+FRAME 369 2.91 recent mean 2.92
+22:49.672  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0370.png.part.png'
+FRAME 370 2.89 recent mean 2.92
+22:52.657  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0371.png.part.png'
+FRAME 371 2.86 recent mean 2.92
+22:55.641  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0372.png.part.png'
+FRAME 372 2.87 recent mean 2.92
+22:58.625  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0373.png.part.png'
+FRAME 373 2.88 recent mean 2.92
+23:01.610  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0374.png.part.png'
+FRAME 374 2.88 recent mean 2.91
+23:04.594  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0375.png.part.png'
+FRAME 375 2.86 recent mean 2.91
+23:07.594  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0376.png.part.png'
+FRAME 376 2.89 recent mean 2.91
+23:10.547  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0377.png.part.png'
+FRAME 377 2.82 recent mean 2.91
+23:13.485  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0378.png.part.png'
+FRAME 378 2.84 recent mean 2.9
+23:16.407  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0379.png.part.png'
+FRAME 379 2.82 recent mean 2.9
+23:19.328  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0380.png.part.png'
+FRAME 380 2.79 recent mean 2.89
+23:22.266  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0381.png.part.png'
+FRAME 381 2.81 recent mean 2.89
+23:25.203  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0382.png.part.png'
+FRAME 382 2.82 recent mean 2.88
+23:28.141  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0383.png.part.png'
+FRAME 383 2.81 recent mean 2.87
+23:31.047  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0384.png.part.png'
+FRAME 384 2.81 recent mean 2.87
+23:34.016  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0385.png.part.png'
+FRAME 385 2.87 recent mean 2.87
+23:37.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0386.png.part.png'
+FRAME 386 2.89 recent mean 2.87
+23:40.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0387.png.part.png'
+FRAME 387 2.89 recent mean 2.87
+23:43.047  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0388.png.part.png'
+FRAME 388 2.95 recent mean 2.87
+23:46.110  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0389.png.part.png'
+FRAME 389 2.94 recent mean 2.87
+23:49.188  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0390.png.part.png'
+FRAME 390 2.96 recent mean 2.87
+23:52.235  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0391.png.part.png'
+FRAME 391 2.95 recent mean 2.87
+23:55.328  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0392.png.part.png'
+FRAME 392 2.95 recent mean 2.88
+23:58.407  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0393.png.part.png'
+FRAME 393 2.98 recent mean 2.88
+24:01.500  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0394.png.part.png'
+FRAME 394 2.98 recent mean 2.88
+24:04.594  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0395.png.part.png'
+FRAME 395 2.96 recent mean 2.89
+24:07.719  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0396.png.part.png'
+FRAME 396 3.02 recent mean 2.89
+24:10.828  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0397.png.part.png'
+FRAME 397 2.99 recent mean 2.89
+24:13.922  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0398.png.part.png'
+FRAME 398 2.99 recent mean 2.9
+24:17.016  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0399.png.part.png'
+FRAME 399 2.98 recent mean 2.9
+24:20.188  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0400.png.part.png'
+FRAME 400 3.02 recent mean 2.9
+24:23.266  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0401.png.part.png'
+FRAME 401 2.97 recent mean 2.91
+24:26.391  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0402.png.part.png'
+FRAME 402 2.99 recent mean 2.91
+24:29.469  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0403.png.part.png'
+FRAME 403 3.0 recent mean 2.91
+24:32.578  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0404.png.part.png'
+FRAME 404 2.98 recent mean 2.92
+24:35.703  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0405.png.part.png'
+FRAME 405 3.01 recent mean 2.92
+24:38.813  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0406.png.part.png'
+FRAME 406 3.0 recent mean 2.93
+24:41.922  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0407.png.part.png'
+FRAME 407 3.02 recent mean 2.93
+24:45.047  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0408.png.part.png'
+FRAME 408 3.0 recent mean 2.94
+24:48.172  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0409.png.part.png'
+FRAME 409 3.01 recent mean 2.94
+24:51.266  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0411.png.part.png'
+FRAME 411 3.0 recent mean 2.95
+24:54.344  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0412.png.part.png'
+FRAME 412 2.97 recent mean 2.96
+24:57.453  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0413.png.part.png'
+FRAME 413 3.0 recent mean 2.96
+25:00.547  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0414.png.part.png'
+FRAME 414 2.96 recent mean 2.97
+25:03.657  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0415.png.part.png'
+FRAME 415 2.99 recent mean 2.97
+25:06.750  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0416.png.part.png'
+FRAME 416 2.97 recent mean 2.98
+25:09.860  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0417.png.part.png'
+FRAME 417 2.99 recent mean 2.98
+25:12.938  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0418.png.part.png'
+FRAME 418 2.98 recent mean 2.98
+25:15.953  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0419.png.part.png'
+FRAME 419 2.9 recent mean 2.98
+25:18.953  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0420.png.part.png'
+FRAME 420 2.9 recent mean 2.98
+25:22.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0421.png.part.png'
+FRAME 421 2.91 recent mean 2.98
+25:24.969  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0422.png.part.png'
+FRAME 422 2.89 recent mean 2.98
+25:28.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0423.png.part.png'
+FRAME 423 2.89 recent mean 2.97
+25:30.953  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0424.png.part.png'
+FRAME 424 2.85 recent mean 2.97
+25:33.953  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0425.png.part.png'
+FRAME 425 2.88 recent mean 2.97
+25:36.938  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0426.png.part.png'
+FRAME 426 2.86 recent mean 2.96
+25:39.938  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0427.png.part.png'
+FRAME 427 2.9 recent mean 2.96
+25:42.938  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0428.png.part.png'
+FRAME 428 2.87 recent mean 2.96
+25:45.953  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0429.png.part.png'
+FRAME 429 2.91 recent mean 2.95
+25:48.985  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0430.png.part.png'
+FRAME 430 2.89 recent mean 2.95
+25:52.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0431.png.part.png'
+FRAME 431 2.9 recent mean 2.95
+25:55.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0432.png.part.png'
+FRAME 432 2.9 recent mean 2.94
+25:58.016  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0433.png.part.png'
+FRAME 433 2.88 recent mean 2.94
+26:01.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0434.png.part.png'
+FRAME 434 2.89 recent mean 2.94
+26:04.063  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0435.png.part.png'
+FRAME 435 2.92 recent mean 2.93
+26:07.110  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0436.png.part.png'
+FRAME 436 2.9 recent mean 2.93
+26:10.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0437.png.part.png'
+FRAME 437 2.88 recent mean 2.93
+26:13.141  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0438.png.part.png'
+FRAME 438 2.94 recent mean 2.93
+26:16.141  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0439.png.part.png'
+FRAME 439 2.89 recent mean 2.92
+26:19.172  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0440.png.part.png'
+FRAME 440 2.92 recent mean 2.92
+26:22.203  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0442.png.part.png'
+FRAME 442 2.91 recent mean 2.92
+26:25.203  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0443.png.part.png'
+FRAME 443 2.89 recent mean 2.91
+26:28.250  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0444.png.part.png'
+FRAME 444 2.92 recent mean 2.91
+26:31.235  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0445.png.part.png'
+FRAME 445 2.87 recent mean 2.91
+26:34.203  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0446.png.part.png'
+FRAME 446 2.87 recent mean 2.9
+26:37.188  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0447.png.part.png'
+FRAME 447 2.89 recent mean 2.9
+26:40.219  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0448.png.part.png'
+FRAME 448 2.9 recent mean 2.9
+26:43.235  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0449.png.part.png'
+FRAME 449 2.87 recent mean 2.89
+26:46.219  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0450.png.part.png'
+FRAME 450 2.86 recent mean 2.89
+26:49.203  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0451.png.part.png'
+FRAME 451 2.87 recent mean 2.89
+26:52.172  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0452.png.part.png'
+FRAME 452 2.86 recent mean 2.89
+26:55.141  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0453.png.part.png'
+FRAME 453 2.88 recent mean 2.89
+26:58.172  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0454.png.part.png'
+FRAME 454 2.92 recent mean 2.89
+27:01.188  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0455.png.part.png'
+FRAME 455 2.88 recent mean 2.89
+27:04.235  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0456.png.part.png'
+FRAME 456 2.92 recent mean 2.89
+27:07.250  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0457.png.part.png'
+FRAME 457 2.89 recent mean 2.89
+27:10.250  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0458.png.part.png'
+FRAME 458 2.87 recent mean 2.89
+27:13.219  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0459.png.part.png'
+FRAME 459 2.87 recent mean 2.89
+27:16.219  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0460.png.part.png'
+FRAME 460 2.87 recent mean 2.89
+27:19.203  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0461.png.part.png'
+FRAME 461 2.87 recent mean 2.89
+27:22.172  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0462.png.part.png'
+FRAME 462 2.85 recent mean 2.89
+27:25.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0463.png.part.png'
+FRAME 463 2.82 recent mean 2.89
+27:28.063  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0464.png.part.png'
+FRAME 464 2.84 recent mean 2.89
+27:31.032  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0465.png.part.png'
+FRAME 465 2.86 recent mean 2.88
+27:34.016  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0466.png.part.png'
+FRAME 466 2.89 recent mean 2.88
+27:37.016  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0467.png.part.png'
+FRAME 467 2.87 recent mean 2.88
+27:39.985  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0468.png.part.png'
+FRAME 468 2.87 recent mean 2.88
+27:42.969  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0469.png.part.png'
+FRAME 469 2.87 recent mean 2.88
+27:45.938  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0470.png.part.png'
+FRAME 470 2.86 recent mean 2.88
+27:48.907  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0471.png.part.png'
+FRAME 471 2.86 recent mean 2.88
+27:51.860  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0472.png.part.png'
+FRAME 472 2.84 recent mean 2.87
+27:54.844  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0473.png.part.png'
+FRAME 473 2.87 recent mean 2.87
+27:57.797  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0474.png.part.png'
+FRAME 474 2.86 recent mean 2.87
+28:00.782  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0475.png.part.png'
+FRAME 475 2.84 recent mean 2.87
+28:03.750  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0476.png.part.png'
+FRAME 476 2.85 recent mean 2.87
+28:06.735  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0477.png.part.png'
+FRAME 477 2.88 recent mean 2.87
+28:09.688  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0478.png.part.png'
+FRAME 478 2.82 recent mean 2.87
+28:12.657  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0479.png.part.png'
+FRAME 479 2.85 recent mean 2.87
+28:15.594  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0480.png.part.png'
+FRAME 480 2.82 recent mean 2.86
+28:18.547  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0481.png.part.png'
+FRAME 481 2.85 recent mean 2.86
+28:21.516  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0482.png.part.png'
+FRAME 482 2.87 recent mean 2.86
+28:24.469  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0483.png.part.png'
+FRAME 483 2.87 recent mean 2.86
+28:27.422  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0484.png.part.png'
+FRAME 484 2.81 recent mean 2.86
+28:30.375  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0485.png.part.png'
+FRAME 485 2.84 recent mean 2.86
+28:33.282  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0486.png.part.png'
+FRAME 486 2.8 recent mean 2.85
+28:36.250  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0487.png.part.png'
+FRAME 487 2.84 recent mean 2.85
+28:39.172  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0488.png.part.png'
+FRAME 488 2.8 recent mean 2.85
+28:42.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0489.png.part.png'
+FRAME 489 2.81 recent mean 2.85
+28:45.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0490.png.part.png'
+FRAME 490 2.77 recent mean 2.85
+28:47.875  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0491.png.part.png'
+FRAME 491 2.78 recent mean 2.84
+28:50.813  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0492.png.part.png'
+FRAME 492 2.81 recent mean 2.84
+28:53.688  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0493.png.part.png'
+FRAME 493 2.78 recent mean 2.84
+28:56.719  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0494.png.part.png'
+FRAME 494 2.92 recent mean 2.84
+28:59.672  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0495.png.part.png'
+FRAME 495 2.82 recent mean 2.84
+29:02.657  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0496.png.part.png'
+FRAME 496 2.87 recent mean 2.84
+29:05.578  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0497.png.part.png'
+FRAME 497 2.8 recent mean 2.84
+29:08.500  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0498.png.part.png'
+FRAME 498 2.83 recent mean 2.84
+29:11.453  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0499.png.part.png'
+FRAME 499 2.82 recent mean 2.83
+29:14.391  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0500.png.part.png'
+FRAME 500 2.82 recent mean 2.83
+29:17.328  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0501.png.part.png'
+FRAME 501 2.8 recent mean 2.83
+29:20.250  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0502.png.part.png'
+FRAME 502 2.78 recent mean 2.83
+29:23.188  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0503.png.part.png'
+FRAME 503 2.83 recent mean 2.83
+29:26.141  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0504.png.part.png'
+FRAME 504 2.83 recent mean 2.83
+29:29.063  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0505.png.part.png'
+FRAME 505 2.81 recent mean 2.83
+29:31.985  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0506.png.part.png'
+FRAME 506 2.8 recent mean 2.82
+29:34.938  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0507.png.part.png'
+FRAME 507 2.83 recent mean 2.82
+29:37.860  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0508.png.part.png'
+FRAME 508 2.8 recent mean 2.82
+29:40.797  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0509.png.part.png'
+FRAME 509 2.85 recent mean 2.82
+29:43.766  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0510.png.part.png'
+FRAME 510 2.84 recent mean 2.82
+29:46.719  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0511.png.part.png'
+FRAME 511 2.83 recent mean 2.82
+29:49.672  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0512.png.part.png'
+FRAME 512 2.85 recent mean 2.82
+29:52.657  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0513.png.part.png'
+FRAME 513 2.84 recent mean 2.82
+29:55.625  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0514.png.part.png'
+FRAME 514 2.86 recent mean 2.82
+29:58.563  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0515.png.part.png'
+FRAME 515 2.84 recent mean 2.82
+30:01.532  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0516.png.part.png'
+FRAME 516 2.83 recent mean 2.82
+30:04.485  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0517.png.part.png'
+FRAME 517 2.85 recent mean 2.82
+30:07.438  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0518.png.part.png'
+FRAME 518 2.82 recent mean 2.82
+30:10.344  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0519.png.part.png'
+FRAME 519 2.8 recent mean 2.82
+30:13.282  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0520.png.part.png'
+FRAME 520 2.82 recent mean 2.83
+30:16.219  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0521.png.part.png'
+FRAME 521 2.83 recent mean 2.83
+30:19.157  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0522.png.part.png'
+FRAME 522 2.83 recent mean 2.83
+30:22.125  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0523.png.part.png'
+FRAME 523 2.82 recent mean 2.83
+30:25.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0524.png.part.png'
+FRAME 524 2.89 recent mean 2.83
+30:28.032  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0525.png.part.png'
+FRAME 525 2.79 recent mean 2.83
+30:30.953  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0526.png.part.png'
+FRAME 526 2.81 recent mean 2.83
+30:33.875  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0527.png.part.png'
+FRAME 527 2.8 recent mean 2.83
+30:36.813  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0528.png.part.png'
+FRAME 528 2.85 recent mean 2.83
+30:39.735  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0529.png.part.png'
+FRAME 529 2.8 recent mean 2.83
+30:42.688  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0530.png.part.png'
+FRAME 530 2.83 recent mean 2.83
+30:45.594  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0531.png.part.png'
+FRAME 531 2.78 recent mean 2.83
+30:48.516  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0532.png.part.png'
+FRAME 532 2.82 recent mean 2.83
+30:51.485  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0533.png.part.png'
+FRAME 533 2.82 recent mean 2.83
+30:54.375  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0534.png.part.png'
+FRAME 534 2.78 recent mean 2.82
+30:57.313  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0535.png.part.png'
+FRAME 535 2.82 recent mean 2.83
+31:00.235  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0536.png.part.png'
+FRAME 536 2.77 recent mean 2.82
+31:03.141  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0537.png.part.png'
+FRAME 537 2.79 recent mean 2.82
+31:06.016  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0538.png.part.png'
+FRAME 538 2.75 recent mean 2.82
+31:08.875  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0539.png.part.png'
+FRAME 539 2.77 recent mean 2.82
+31:11.782  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0540.png.part.png'
+FRAME 540 2.77 recent mean 2.82
+31:14.657  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0541.png.part.png'
+FRAME 541 2.77 recent mean 2.81
+31:17.532  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0542.png.part.png'
+FRAME 542 2.72 recent mean 2.81
+31:20.391  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0543.png.part.png'
+FRAME 543 2.77 recent mean 2.81
+31:23.297  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0544.png.part.png'
+FRAME 544 2.76 recent mean 2.8
+31:26.203  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0545.png.part.png'
+FRAME 545 2.78 recent mean 2.8
+31:29.078  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0546.png.part.png'
+FRAME 546 2.73 recent mean 2.8
+31:31.907  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0547.png.part.png'
+FRAME 547 2.74 recent mean 2.8
+31:34.782  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0548.png.part.png'
+FRAME 548 2.77 recent mean 2.79
+31:37.672  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0549.png.part.png'
+FRAME 549 2.74 recent mean 2.79
+31:40.547  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0551.png.part.png'
+FRAME 551 2.78 recent mean 2.79
+31:43.453  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0552.png.part.png'
+FRAME 552 2.79 recent mean 2.79
+31:46.313  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0553.png.part.png'
+FRAME 553 2.75 recent mean 2.79
+31:49.203  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0554.png.part.png'
+FRAME 554 2.75 recent mean 2.78
+31:52.047  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0555.png.part.png'
+FRAME 555 2.76 recent mean 2.78
+31:54.953  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0556.png.part.png'
+FRAME 556 2.79 recent mean 2.78
+31:57.782  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0557.png.part.png'
+FRAME 557 2.71 recent mean 2.78
+32:00.610  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0558.png.part.png'
+FRAME 558 2.72 recent mean 2.77
+32:03.453  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0559.png.part.png'
+FRAME 559 2.72 recent mean 2.77
+32:06.266  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0560.png.part.png'
+FRAME 560 2.69 recent mean 2.76
+32:09.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0561.png.part.png'
+FRAME 561 2.72 recent mean 2.76
+32:11.891  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0562.png.part.png'
+FRAME 562 2.67 recent mean 2.76
+32:14.703  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0563.png.part.png'
+FRAME 563 2.69 recent mean 2.75
+32:17.547  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0564.png.part.png'
+FRAME 564 2.7 recent mean 2.75
+32:20.344  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0565.png.part.png'
+FRAME 565 2.68 recent mean 2.75
+32:23.125  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0566.png.part.png'
+FRAME 566 2.68 recent mean 2.74
+32:25.922  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0567.png.part.png'
+FRAME 567 2.7 recent mean 2.74
+32:28.719  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0568.png.part.png'
+FRAME 568 2.69 recent mean 2.74
+32:31.578  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0569.png.part.png'
+FRAME 569 2.73 recent mean 2.73
+32:34.391  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0570.png.part.png'
+FRAME 570 2.71 recent mean 2.73
+32:37.203  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0571.png.part.png'
+FRAME 571 2.71 recent mean 2.73
+32:40.016  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0572.png.part.png'
+FRAME 572 2.69 recent mean 2.73
+32:42.828  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0573.png.part.png'
+FRAME 573 2.69 recent mean 2.73
+32:45.625  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0574.png.part.png'
+FRAME 574 2.69 recent mean 2.72
+32:48.453  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0575.png.part.png'
+FRAME 575 2.71 recent mean 2.72
+32:51.266  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0576.png.part.png'
+FRAME 576 2.73 recent mean 2.72
+32:54.157  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0577.png.part.png'
+FRAME 577 2.73 recent mean 2.72
+32:56.985  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0578.png.part.png'
+FRAME 578 2.74 recent mean 2.72
+32:59.875  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0579.png.part.png'
+FRAME 579 2.74 recent mean 2.72
+33:02.735  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0580.png.part.png'
+FRAME 580 2.77 recent mean 2.72
+33:05.641  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0581.png.part.png'
+FRAME 581 2.77 recent mean 2.72
+33:08.485  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0582.png.part.png'
+FRAME 582 2.72 recent mean 2.72
+33:11.344  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0583.png.part.png'
+FRAME 583 2.74 recent mean 2.72
+33:14.188  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0584.png.part.png'
+FRAME 584 2.74 recent mean 2.72
+33:17.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0585.png.part.png'
+FRAME 585 2.76 recent mean 2.72
+33:19.922  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0586.png.part.png'
+FRAME 586 2.74 recent mean 2.72
+33:22.813  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0587.png.part.png'
+FRAME 587 2.75 recent mean 2.72
+33:25.672  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0588.png.part.png'
+FRAME 588 2.76 recent mean 2.72
+33:28.547  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0589.png.part.png'
+FRAME 589 2.78 recent mean 2.72
+33:31.422  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0590.png.part.png'
+FRAME 590 2.73 recent mean 2.72
+33:34.313  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0591.png.part.png'
+FRAME 591 2.8 recent mean 2.72
+33:37.250  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0592.png.part.png'
+FRAME 592 2.81 recent mean 2.73
+33:40.172  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0593.png.part.png'
+FRAME 593 2.81 recent mean 2.73
+33:43.047  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0594.png.part.png'
+FRAME 594 2.78 recent mean 2.74
+33:45.938  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0595.png.part.png'
+FRAME 595 2.78 recent mean 2.74
+33:48.907  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0596.png.part.png'
+FRAME 596 2.84 recent mean 2.74
+33:51.813  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0597.png.part.png'
+FRAME 597 2.79 recent mean 2.75
+33:54.703  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0598.png.part.png'
+FRAME 598 2.8 recent mean 2.75
+33:57.625  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0599.png.part.png'
+FRAME 599 2.78 recent mean 2.75
+34:00.516  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0600.png.part.png'
+FRAME 600 2.79 recent mean 2.75
+34:03.375  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0601.png.part.png'
+FRAME 601 2.74 recent mean 2.76
+34:06.266  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0602.png.part.png'
+FRAME 602 2.76 recent mean 2.76
+34:09.110  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0603.png.part.png'
+FRAME 603 2.72 recent mean 2.76
+34:11.969  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0604.png.part.png'
+FRAME 604 2.74 recent mean 2.76
+34:14.891  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0605.png.part.png'
+FRAME 605 2.8 recent mean 2.76
+34:17.735  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0606.png.part.png'
+FRAME 606 2.75 recent mean 2.76
+34:20.563  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0607.png.part.png'
+FRAME 607 2.72 recent mean 2.76
+34:23.438  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0608.png.part.png'
+FRAME 608 2.77 recent mean 2.77
+34:26.282  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0609.png.part.png'
+FRAME 609 2.73 recent mean 2.77
+34:29.172  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0610.png.part.png'
+FRAME 610 2.74 recent mean 2.76
+34:32.110  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0611.png.part.png'
+FRAME 611 2.84 recent mean 2.77
+34:35.047  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0612.png.part.png'
+FRAME 612 2.81 recent mean 2.77
+34:37.891  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0613.png.part.png'
+FRAME 613 2.72 recent mean 2.77
+34:40.719  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0614.png.part.png'
+FRAME 614 2.72 recent mean 2.77
+34:43.547  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0615.png.part.png'
+FRAME 615 2.7 recent mean 2.77
+34:46.360  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0616.png.part.png'
+FRAME 616 2.71 recent mean 2.77
+34:49.313  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0617.png.part.png'
+FRAME 617 2.83 recent mean 2.77
+34:52.235  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0618.png.part.png'
+FRAME 618 2.8 recent mean 2.77
+34:55.313  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0650.png.part.png'
+FRAME 650 2.96 recent mean 2.78
+34:58.422  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0651.png.part.png'
+FRAME 651 2.96 recent mean 2.78
+35:01.516  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0652.png.part.png'
+FRAME 652 3.01 recent mean 2.79
+35:04.578  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0653.png.part.png'
+FRAME 653 2.94 recent mean 2.8
+35:07.672  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0654.png.part.png'
+FRAME 654 2.96 recent mean 2.8
+35:10.891  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0655.png.part.png'
+FRAME 655 3.06 recent mean 2.81
+35:14.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0656.png.part.png'
+FRAME 656 3.1 recent mean 2.82
+35:17.188  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0657.png.part.png'
+FRAME 657 2.95 recent mean 2.82
+35:20.282  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0658.png.part.png'
+FRAME 658 2.97 recent mean 2.83
+35:23.641  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0659.png.part.png'
+FRAME 659 3.26 recent mean 2.85
+35:27.032  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0661.png.part.png'
+FRAME 661 3.25 recent mean 2.86
+35:30.422  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0662.png.part.png'
+FRAME 662 3.27 recent mean 2.88
+35:33.797  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0663.png.part.png'
+FRAME 663 3.3 recent mean 2.9
+35:37.203  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0664.png.part.png'
+FRAME 664 3.3 recent mean 2.91
+35:40.625  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0665.png.part.png'
+FRAME 665 3.29 recent mean 2.93
+35:44.016  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0666.png.part.png'
+FRAME 666 3.31 recent mean 2.95
+35:47.422  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0667.png.part.png'
+FRAME 667 3.25 recent mean 2.97
+35:50.797  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0668.png.part.png'
+FRAME 668 3.27 recent mean 2.98
+35:54.157  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0669.png.part.png'
+FRAME 669 3.25 recent mean 3.0
+35:57.516  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0670.png.part.png'
+FRAME 670 3.23 recent mean 3.02
+36:00.875  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0671.png.part.png'
+FRAME 671 3.26 recent mean 3.03
+36:04.250  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0672.png.part.png'
+FRAME 672 3.25 recent mean 3.05
+36:07.578  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0673.png.part.png'
+FRAME 673 3.2 recent mean 3.06
+36:10.953  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0674.png.part.png'
+FRAME 674 3.26 recent mean 3.08
+36:14.328  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0675.png.part.png'
+FRAME 675 3.26 recent mean 3.1
+36:17.672  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0676.png.part.png'
+FRAME 676 3.21 recent mean 3.11
+36:21.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0677.png.part.png'
+FRAME 677 3.23 recent mean 3.13
+36:24.297  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0678.png.part.png'
+FRAME 678 3.2 recent mean 3.15
+36:27.610  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0679.png.part.png'
+FRAME 679 3.15 recent mean 3.16
+36:30.860  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0680.png.part.png'
+FRAME 680 3.14 recent mean 3.17
+36:34.110  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0681.png.part.png'
+FRAME 681 3.14 recent mean 3.17
+36:37.360  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0682.png.part.png'
+FRAME 682 3.15 recent mean 3.18
+36:40.641  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0683.png.part.png'
+FRAME 683 3.16 recent mean 3.19
+36:43.922  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0684.png.part.png'
+FRAME 684 3.18 recent mean 3.19
+36:47.141  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0685.png.part.png'
+FRAME 685 3.1 recent mean 3.2
+36:50.360  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0686.png.part.png'
+FRAME 686 3.11 recent mean 3.2
+36:53.625  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0687.png.part.png'
+FRAME 687 3.15 recent mean 3.2
+36:56.922  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0688.png.part.png'
+FRAME 688 3.15 recent mean 3.21
+37:00.110  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0690.png.part.png'
+FRAME 690 3.06 recent mean 3.21
+37:03.266  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0691.png.part.png'
+FRAME 691 3.05 recent mean 3.2
+37:06.453  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0692.png.part.png'
+FRAME 692 3.07 recent mean 3.2
+37:09.625  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0693.png.part.png'
+FRAME 693 3.06 recent mean 3.19
+37:12.813  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0694.png.part.png'
+FRAME 694 3.05 recent mean 3.18
+37:16.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0695.png.part.png'
+FRAME 695 3.09 recent mean 3.18
+37:19.235  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0696.png.part.png'
+FRAME 696 3.07 recent mean 3.17
+37:22.422  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0697.png.part.png'
+FRAME 697 3.09 recent mean 3.16
+37:25.610  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0698.png.part.png'
+FRAME 698 3.05 recent mean 3.15
+37:28.782  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0699.png.part.png'
+FRAME 699 3.09 recent mean 3.15
+37:31.922  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0700.png.part.png'
+FRAME 700 3.01 recent mean 3.14
+37:35.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0701.png.part.png'
+FRAME 701 3.06 recent mean 3.13
+37:38.219  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0702.png.part.png'
+FRAME 702 3.03 recent mean 3.13
+37:41.375  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0703.png.part.png'
+FRAME 703 3.02 recent mean 3.12
+37:44.485  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0704.png.part.png'
+FRAME 704 3.0 recent mean 3.11
+37:47.594  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0705.png.part.png'
+FRAME 705 3.01 recent mean 3.1
+37:50.735  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0706.png.part.png'
+FRAME 706 3.01 recent mean 3.1
+37:53.860  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0707.png.part.png'
+FRAME 707 3.02 recent mean 3.09
+37:57.016  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0708.png.part.png'
+FRAME 708 3.03 recent mean 3.08
+37:59.860  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0737.png.part.png'
+FRAME 737 2.73 recent mean 3.07
+38:02.735  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0738.png.part.png'
+FRAME 738 2.77 recent mean 3.05
+38:05.610  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0739.png.part.png'
+FRAME 739 2.75 recent mean 3.04
+38:08.516  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0740.png.part.png'
+FRAME 740 2.77 recent mean 3.03
+38:11.391  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0741.png.part.png'
+FRAME 741 2.75 recent mean 3.02
+38:14.266  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0742.png.part.png'
+FRAME 742 2.76 recent mean 3.0
+38:17.172  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0743.png.part.png'
+FRAME 743 2.78 recent mean 2.99
+38:20.063  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0744.png.part.png'
+FRAME 744 2.75 recent mean 2.98
+38:22.938  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0745.png.part.png'
+FRAME 745 2.75 recent mean 2.97
+38:25.797  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0746.png.part.png'
+FRAME 746 2.75 recent mean 2.95
+38:28.703  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0747.png.part.png'
+FRAME 747 2.77 recent mean 2.94
+38:31.578  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0748.png.part.png'
+FRAME 748 2.74 recent mean 2.93
+38:34.469  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0749.png.part.png'
+FRAME 749 2.79 recent mean 2.92
+38:37.375  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0750.png.part.png'
+FRAME 750 2.8 recent mean 2.91
+38:40.313  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0751.png.part.png'
+FRAME 751 2.81 recent mean 2.9
+38:43.250  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0752.png.part.png'
+FRAME 752 2.81 recent mean 2.9
+38:46.172  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0753.png.part.png'
+FRAME 753 2.81 recent mean 2.89
+38:49.110  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0754.png.part.png'
+FRAME 754 2.83 recent mean 2.88
+38:52.063  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0755.png.part.png'
+FRAME 755 2.83 recent mean 2.87
+38:55.063  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0756.png.part.png'
+FRAME 756 2.9 recent mean 2.86
+38:58.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0757.png.part.png'
+FRAME 757 2.8 recent mean 2.86
+39:00.969  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0758.png.part.png'
+FRAME 758 2.86 recent mean 2.85
+39:03.938  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0759.png.part.png'
+FRAME 759 2.84 recent mean 2.84
+39:06.891  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0760.png.part.png'
+FRAME 760 2.87 recent mean 2.84
+39:09.844  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0761.png.part.png'
+FRAME 761 2.8 recent mean 2.83
+39:12.813  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0762.png.part.png'
+FRAME 762 2.88 recent mean 2.83
+39:15.860  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0763.png.part.png'
+FRAME 763 2.92 recent mean 2.82
+39:18.860  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0764.png.part.png'
+FRAME 764 2.84 recent mean 2.82
+39:21.797  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0765.png.part.png'
+FRAME 765 2.85 recent mean 2.81
+39:24.782  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0766.png.part.png'
+FRAME 766 2.87 recent mean 2.81
+39:27.750  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0767.png.part.png'
+FRAME 767 2.85 recent mean 2.81
+39:30.703  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0768.png.part.png'
+FRAME 768 2.85 recent mean 2.81
+39:33.735  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0769.png.part.png'
+FRAME 769 2.91 recent mean 2.82
+39:36.719  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0770.png.part.png'
+FRAME 770 2.87 recent mean 2.82
+39:39.703  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0771.png.part.png'
+FRAME 771 2.86 recent mean 2.83
+39:42.688  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0772.png.part.png'
+FRAME 772 2.89 recent mean 2.83
+39:45.735  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0773.png.part.png'
+FRAME 773 2.93 recent mean 2.83
+39:48.766  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0774.png.part.png'
+FRAME 774 2.91 recent mean 2.84
+39:51.828  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0775.png.part.png'
+FRAME 775 2.96 recent mean 2.85
+39:54.907  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0776.png.part.png'
+FRAME 776 2.96 recent mean 2.85
+39:58.032  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0777.png.part.png'
+FRAME 777 2.97 recent mean 2.86
+40:01.078  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0778.png.part.png'
+FRAME 778 2.95 recent mean 2.87
+40:04.141  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0779.png.part.png'
+FRAME 779 2.93 recent mean 2.87
+40:07.188  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0780.png.part.png'
+FRAME 780 2.94 recent mean 2.88
+40:10.266  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0781.png.part.png'
+FRAME 781 2.94 recent mean 2.88
+40:13.297  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0782.png.part.png'
+FRAME 782 2.95 recent mean 2.89
+40:16.391  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0783.png.part.png'
+FRAME 783 2.96 recent mean 2.89
+40:19.469  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0784.png.part.png'
+FRAME 784 2.96 recent mean 2.9
+40:22.516  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0785.png.part.png'
+FRAME 785 2.95 recent mean 2.9
+40:25.594  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0786.png.part.png'
+FRAME 786 2.94 recent mean 2.9
+40:28.641  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0787.png.part.png'
+FRAME 787 2.9 recent mean 2.9
+40:31.719  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0788.png.part.png'
+FRAME 788 2.96 recent mean 2.91
+40:34.766  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0789.png.part.png'
+FRAME 789 2.93 recent mean 2.91
+40:37.860  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0790.png.part.png'
+FRAME 790 2.98 recent mean 2.91
+40:40.907  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0791.png.part.png'
+FRAME 791 2.93 recent mean 2.92
+40:43.938  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0792.png.part.png'
+FRAME 792 2.93 recent mean 2.92
+40:46.969  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0793.png.part.png'
+FRAME 793 2.92 recent mean 2.92
+40:50.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0794.png.part.png'
+FRAME 794 2.91 recent mean 2.92
+40:53.063  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0795.png.part.png'
+FRAME 795 2.94 recent mean 2.92
+40:56.125  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0796.png.part.png'
+FRAME 796 2.9 recent mean 2.93
+40:58.750  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0797.png.part.png'
+FRAME 797 2.52 recent mean 2.92
+41:01.422  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0798.png.part.png'
+FRAME 798 2.55 recent mean 2.91
+41:04.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0799.png.part.png'
+FRAME 799 2.57 recent mean 2.89
+41:06.797  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0800.png.part.png'
+FRAME 800 2.56 recent mean 2.88
+41:09.500  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0801.png.part.png'
+FRAME 801 2.6 recent mean 2.87
+41:12.235  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0803.png.part.png'
+FRAME 803 2.59 recent mean 2.86
+41:14.969  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0804.png.part.png'
+FRAME 804 2.61 recent mean 2.85
+41:17.703  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0805.png.part.png'
+FRAME 805 2.61 recent mean 2.84
+41:20.453  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0806.png.part.png'
+FRAME 806 2.61 recent mean 2.83
+41:23.172  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0807.png.part.png'
+FRAME 807 2.6 recent mean 2.82
+41:25.875  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0808.png.part.png'
+FRAME 808 2.58 recent mean 2.81
+41:28.578  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0809.png.part.png'
+FRAME 809 2.6 recent mean 2.8
+41:31.313  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0811.png.part.png'
+FRAME 811 2.62 recent mean 2.79
+41:34.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0812.png.part.png'
+FRAME 812 2.65 recent mean 2.78
+41:36.891  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0813.png.part.png'
+FRAME 813 2.67 recent mean 2.77
+41:39.703  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0814.png.part.png'
+FRAME 814 2.7 recent mean 2.76
+41:42.500  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0815.png.part.png'
+FRAME 815 2.67 recent mean 2.75
+41:45.344  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0817.png.part.png'
+FRAME 817 2.74 recent mean 2.74
+41:48.188  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0818.png.part.png'
+FRAME 818 2.73 recent mean 2.73
+41:51.032  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0819.png.part.png'
+FRAME 819 2.71 recent mean 2.73
+41:53.891  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0820.png.part.png'
+FRAME 820 2.74 recent mean 2.72
+41:56.766  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0822.png.part.png'
+FRAME 822 2.78 recent mean 2.72
+41:59.657  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0823.png.part.png'
+FRAME 823 2.75 recent mean 2.71
+42:02.516  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0824.png.part.png'
+FRAME 824 2.74 recent mean 2.7
+42:05.360  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0825.png.part.png'
+FRAME 825 2.73 recent mean 2.69
+42:08.203  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0826.png.part.png'
+FRAME 826 2.71 recent mean 2.69
+42:11.032  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0827.png.part.png'
+FRAME 827 2.72 recent mean 2.68
+42:13.875  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0828.png.part.png'
+FRAME 828 2.73 recent mean 2.67
+42:16.703  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0829.png.part.png'
+FRAME 829 2.71 recent mean 2.67
+42:19.547  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0830.png.part.png'
+FRAME 830 2.71 recent mean 2.66
+42:22.407  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0831.png.part.png'
+FRAME 831 2.74 recent mean 2.67
+42:25.266  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0832.png.part.png'
+FRAME 832 2.72 recent mean 2.67
+42:28.141  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0833.png.part.png'
+FRAME 833 2.75 recent mean 2.68
+42:31.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0834.png.part.png'
+FRAME 834 2.74 recent mean 2.69
+42:33.860  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0835.png.part.png'
+FRAME 835 2.77 recent mean 2.69
+42:36.782  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0836.png.part.png'
+FRAME 836 2.8 recent mean 2.7
+42:39.719  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0837.png.part.png'
+FRAME 837 2.82 recent mean 2.71
+42:42.672  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0838.png.part.png'
+FRAME 838 2.82 recent mean 2.71
+42:45.641  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0839.png.part.png'
+FRAME 839 2.84 recent mean 2.72
+42:48.594  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0840.png.part.png'
+FRAME 840 2.85 recent mean 2.73
+42:51.594  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0841.png.part.png'
+FRAME 841 2.87 recent mean 2.74
+42:54.610  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0842.png.part.png'
+FRAME 842 2.86 recent mean 2.75
+42:57.610  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0843.png.part.png'
+FRAME 843 2.89 recent mean 2.76
+43:00.547  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0844.png.part.png'
+FRAME 844 2.82 recent mean 2.76
+43:03.469  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0845.png.part.png'
+FRAME 845 2.82 recent mean 2.77
+43:06.453  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0846.png.part.png'
+FRAME 846 2.85 recent mean 2.77
+43:09.391  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0847.png.part.png'
+FRAME 847 2.82 recent mean 2.78
+43:12.391  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0848.png.part.png'
+FRAME 848 2.88 recent mean 2.78
+43:15.313  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0849.png.part.png'
+FRAME 849 2.8 recent mean 2.78
+43:18.235  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0850.png.part.png'
+FRAME 850 2.8 recent mean 2.79
+43:21.172  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0851.png.part.png'
+FRAME 851 2.83 recent mean 2.79
+43:24.110  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0852.png.part.png'
+FRAME 852 2.81 recent mean 2.79
+43:27.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0853.png.part.png'
+FRAME 853 2.79 recent mean 2.79
+43:29.907  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0854.png.part.png'
+FRAME 854 2.82 recent mean 2.79
+43:32.828  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0855.png.part.png'
+FRAME 855 2.8 recent mean 2.8
+43:35.719  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0856.png.part.png'
+FRAME 856 2.79 recent mean 2.8
+43:38.672  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0857.png.part.png'
+FRAME 857 2.81 recent mean 2.8
+43:41.594  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0858.png.part.png'
+FRAME 858 2.79 recent mean 2.8
+43:44.500  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0860.png.part.png'
+FRAME 860 2.79 recent mean 2.81
+43:47.422  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0861.png.part.png'
+FRAME 861 2.83 recent mean 2.81
+43:50.344  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0862.png.part.png'
+FRAME 862 2.8 recent mean 2.81
+43:53.235  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0863.png.part.png'
+FRAME 863 2.78 recent mean 2.82
+43:56.157  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0864.png.part.png'
+FRAME 864 2.82 recent mean 2.82
+43:59.125  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0865.png.part.png'
+FRAME 865 2.82 recent mean 2.82
+44:02.157  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0866.png.part.png'
+FRAME 866 2.9 recent mean 2.82
+44:05.110  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0867.png.part.png'
+FRAME 867 2.84 recent mean 2.83
+44:08.172  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0868.png.part.png'
+FRAME 868 2.95 recent mean 2.83
+44:11.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0869.png.part.png'
+FRAME 869 2.81 recent mean 2.83
+44:14.032  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0870.png.part.png'
+FRAME 870 2.81 recent mean 2.83
+44:16.922  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0871.png.part.png'
+FRAME 871 2.79 recent mean 2.83
+44:19.813  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0872.png.part.png'
+FRAME 872 2.76 recent mean 2.82
+44:22.719  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0873.png.part.png'
+FRAME 873 2.79 recent mean 2.82
+44:25.641  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0874.png.part.png'
+FRAME 874 2.79 recent mean 2.82
+44:28.563  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0875.png.part.png'
+FRAME 875 2.82 recent mean 2.82
+44:31.516  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0876.png.part.png'
+FRAME 876 2.84 recent mean 2.82
+44:34.469  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0877.png.part.png'
+FRAME 877 2.85 recent mean 2.82
+44:37.422  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0878.png.part.png'
+FRAME 878 2.85 recent mean 2.82
+44:40.391  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0879.png.part.png'
+FRAME 879 2.85 recent mean 2.82
+44:43.344  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0880.png.part.png'
+FRAME 880 2.82 recent mean 2.82
+44:46.297  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0881.png.part.png'
+FRAME 881 2.85 recent mean 2.82
+44:49.250  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0882.png.part.png'
+FRAME 882 2.82 recent mean 2.82
+44:52.203  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0883.png.part.png'
+FRAME 883 2.85 recent mean 2.82
+44:55.172  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0884.png.part.png'
+FRAME 884 2.85 recent mean 2.82
+44:58.157  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0885.png.part.png'
+FRAME 885 2.88 recent mean 2.83
+45:01.141  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0886.png.part.png'
+FRAME 886 2.87 recent mean 2.83
+45:04.125  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0887.png.part.png'
+FRAME 887 2.88 recent mean 2.83
+45:07.157  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0888.png.part.png'
+FRAME 888 2.88 recent mean 2.83
+45:10.110  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0889.png.part.png'
+FRAME 889 2.84 recent mean 2.84
+45:13.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0890.png.part.png'
+FRAME 890 2.9 recent mean 2.84
+45:16.063  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0892.png.part.png'
+FRAME 892 2.85 recent mean 2.84
+45:19.078  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0893.png.part.png'
+FRAME 893 2.9 recent mean 2.84
+45:22.110  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0894.png.part.png'
+FRAME 894 2.91 recent mean 2.85
+45:25.094  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0895.png.part.png'
+FRAME 895 2.87 recent mean 2.85
+45:28.063  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0896.png.part.png'
+FRAME 896 2.86 recent mean 2.85
+45:31.078  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0898.png.part.png'
+FRAME 898 2.91 recent mean 2.85
+45:34.047  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0899.png.part.png'
+FRAME 899 2.88 recent mean 2.85
+45:37.047  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0900.png.part.png'
+FRAME 900 2.87 recent mean 2.85
+45:40.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0901.png.part.png'
+FRAME 901 2.84 recent mean 2.85
+45:43.000  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0902.png.part.png'
+FRAME 902 2.89 recent mean 2.85
+45:45.953  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0903.png.part.png'
+FRAME 903 2.83 recent mean 2.85
+45:48.938  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0904.png.part.png'
+FRAME 904 2.88 recent mean 2.86
+45:51.907  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0905.png.part.png'
+FRAME 905 2.87 recent mean 2.86
+45:54.922  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0906.png.part.png'
+FRAME 906 2.88 recent mean 2.86
+45:57.922  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0907.png.part.png'
+FRAME 907 2.92 recent mean 2.87
+46:01.125  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0908.png.part.png'
+FRAME 908 3.08 recent mean 2.87
+46:04.532  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0909.png.part.png'
+FRAME 909 3.36 recent mean 2.89
+46:08.407  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0910.png.part.png'
+FRAME 910 3.68 recent mean 2.92
+46:12.235  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0911.png.part.png'
+FRAME 911 3.66 recent mean 2.95
+46:16.297  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0912.png.part.png'
+FRAME 912 3.86 recent mean 2.98
+46:20.016  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0913.png.part.png'
+FRAME 913 3.48 recent mean 3.0
+46:23.203  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0914.png.part.png'
+FRAME 914 3.04 recent mean 3.01
+46:26.657  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0915.png.part.png'
+FRAME 915 3.34 recent mean 3.02
+46:30.407  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0916.png.part.png'
+FRAME 916 3.69 recent mean 3.05
+46:34.110  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0917.png.part.png'
+FRAME 917 3.53 recent mean 3.07
+46:38.063  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0918.png.part.png'
+FRAME 918 3.77 recent mean 3.1
+46:41.875  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0919.png.part.png'
+FRAME 919 3.56 recent mean 3.13
+46:44.891  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0920.png.part.png'
+FRAME 920 2.91 recent mean 3.13
+46:47.922  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0921.png.part.png'
+FRAME 921 2.92 recent mean 3.13
+46:50.969  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0922.png.part.png'
+FRAME 922 2.93 recent mean 3.13
+46:53.969  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0923.png.part.png'
+FRAME 923 2.88 recent mean 3.13
+46:57.016  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0924.png.part.png'
+FRAME 924 2.94 recent mean 3.13
+47:00.032  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0925.png.part.png'
+FRAME 925 2.89 recent mean 3.13
+47:03.078  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0926.png.part.png'
+FRAME 926 2.94 recent mean 3.14
+47:06.110  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0927.png.part.png'
+FRAME 927 2.94 recent mean 3.14
+47:09.157  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0928.png.part.png'
+FRAME 928 2.93 recent mean 3.14
+47:12.188  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0929.png.part.png'
+FRAME 929 2.92 recent mean 3.14
+47:15.235  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0930.png.part.png'
+FRAME 930 2.94 recent mean 3.14
+47:18.297  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0931.png.part.png'
+FRAME 931 2.94 recent mean 3.15
+47:21.328  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0932.png.part.png'
+FRAME 932 2.93 recent mean 3.15
+47:24.328  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0933.png.part.png'
+FRAME 933 2.89 recent mean 3.15
+47:27.360  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0934.png.part.png'
+FRAME 934 2.91 recent mean 3.15
+47:30.360  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0935.png.part.png'
+FRAME 935 2.89 recent mean 3.15
+47:33.344  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0936.png.part.png'
+FRAME 936 2.89 recent mean 3.15
+47:36.360  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0937.png.part.png'
+FRAME 937 2.89 recent mean 3.15
+47:39.360  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0938.png.part.png'
+FRAME 938 2.92 recent mean 3.15
+47:42.407  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0939.png.part.png'
+FRAME 939 2.93 recent mean 3.13
+47:45.422  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0940.png.part.png'
+FRAME 940 2.94 recent mean 3.11
+47:48.500  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0942.png.part.png'
+FRAME 942 2.94 recent mean 3.08
+47:51.516  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0943.png.part.png'
+FRAME 943 2.9 recent mean 3.05
+47:54.516  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0944.png.part.png'
+FRAME 944 2.91 recent mean 3.03
+47:57.532  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0945.png.part.png'
+FRAME 945 2.91 recent mean 3.03
+48:00.547  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0946.png.part.png'
+FRAME 946 2.91 recent mean 3.01
+48:03.563  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0947.png.part.png'
+FRAME 947 2.9 recent mean 2.99
+48:06.610  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0948.png.part.png'
+FRAME 948 2.95 recent mean 2.97
+48:09.625  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0949.png.part.png'
+FRAME 949 2.91 recent mean 2.94
+48:12.641  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0950.png.part.png'
+FRAME 950 2.89 recent mean 2.92
+48:15.657  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0951.png.part.png'
+FRAME 951 2.91 recent mean 2.92
+48:18.719  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0952.png.part.png'
+FRAME 952 2.96 recent mean 2.92
+48:21.969  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0953.png.part.png'
+FRAME 953 3.15 recent mean 2.92
+48:25.032  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0954.png.part.png'
+FRAME 954 2.93 recent mean 2.93
+48:28.063  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0955.png.part.png'
+FRAME 955 2.93 recent mean 2.93
+48:31.125  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0956.png.part.png'
+FRAME 956 2.94 recent mean 2.93
+48:34.188  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0957.png.part.png'
+FRAME 957 2.95 recent mean 2.93
+48:37.203  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0958.png.part.png'
+FRAME 958 2.92 recent mean 2.93
+48:40.328  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0959.png.part.png'
+FRAME 959 2.99 recent mean 2.93
+48:43.469  render           | Saved: 'E:\workspace\create_model\anime\V3\frames\0960.png.part.png'
+FRAME 960 3.03 recent mean 2.93
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)

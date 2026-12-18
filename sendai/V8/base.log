@@ -1,0 +1,13 @@
+00:00.344  blend            | Read blend: "E:\workspace\create_model\sendai\V7\Sendai_V7.blend"
+E:\workspace\create_model\sendai\V8\build.py:102: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat=b.data.materials.new('Warm chestnut');mat.use_nodes=True
+Info: Saved as "Sendai_V8.blend"
+00:07.266  render           | Saved: 'E:\workspace\create_model\sendai\V8\Open.png'
+00:08.610  render           | Saved: 'E:\workspace\create_model\sendai\V8\Half.png'
+00:09.953  render           | Saved: 'E:\workspace\create_model\sendai\V8\Closed.png'
+00:11.344  render           | Saved: 'E:\workspace\create_model\sendai\V8\Quarter.png'
+00:12.735  render           | Saved: 'E:\workspace\create_model\sendai\V8\Late.png'
+00:13.953  render           | Saved: 'E:\workspace\create_model\sendai\V8\Side.png'
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
